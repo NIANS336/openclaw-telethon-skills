@@ -11,9 +11,9 @@ Use the shared Telethon runtime in `../telethon-common`.
    - target (`@username`, numeric id, or `https://t.me/...`)
    - exact message text
 2. Ensure the shared runtime is configured and running:
-   - `skills/telethon-common/.venv/bin/python skills/telethon-common/scripts/telethon_ctl.py start`
+   - `.venv/bin/python telethon-common/scripts/telethon_ctl.py start`
 3. Send exactly one message:
-   - `skills/telethon-common/.venv/bin/python skills/telethon-common/scripts/telethon_ctl.py send <peer> <text>`
+   - `.venv/bin/python telethon-common/scripts/telethon_ctl.py send <peer> <text>`
 4. Report success or the exact error.
 
 ## Rules

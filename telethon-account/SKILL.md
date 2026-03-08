@@ -8,15 +8,15 @@ Use the shared Telethon runtime in `../telethon-common`.
 ## Workflow
 
 1. Ensure the shared runtime is configured:
-   - `skills/telethon-common/secrets/config.json`
-   - `skills/telethon-common/secrets/session/264814615485.session` or a valid `session_str`
+   - `telethon-common/secrets/config.json`
+   - `telethon-common/secrets/session/<session_name>.session` or a valid `session_str`
 2. Start or reuse the daemon:
-   - `skills/telethon-common/.venv/bin/python skills/telethon-common/scripts/telethon_ctl.py start`
+   - `.venv/bin/python telethon-common/scripts/telethon_ctl.py start`
 3. Run one of these commands:
-   - Check login: `... telethon_ctl.py ping`
-   - List dialogs: `... telethon_ctl.py dialogs 100`
-   - List groups/channels: `... telethon_ctl.py groups 100`
-   - Export recent messages: `... telethon_ctl.py messages <peer> 20`
+   - Check login: `.venv/bin/python telethon-common/scripts/telethon_ctl.py ping`
+   - List dialogs: `.venv/bin/python telethon-common/scripts/telethon_ctl.py dialogs 100`
+   - List groups/channels: `.venv/bin/python telethon-common/scripts/telethon_ctl.py groups 100`
+   - Export recent messages: `.venv/bin/python telethon-common/scripts/telethon_ctl.py messages <peer> 20`
 4. Return concise results. Do not send messages from this skill.
 
 ## Notes
